@@ -1,0 +1,20 @@
+[package]
+name = "arkham-city-dualsense-icons"
+version = "1.2.0"
+edition = "2021"
+description = "DualSense button icons for the Steam version of Batman: Arkham City GOTY"
+repository = "https://github.com/vadmonboss/batman-arkham-city-dualsense-icons"
+publish = false
+
+[[bin]]
+name = "ArkhamCity-DualSenseIcons"
+path = "src/main.rs"
+
+[dependencies]
+flate2 = "1"
+zopfli = { version = "0.8", default-features = false, features = ["std", "zlib"] }
+
+[profile.release]
+opt-level = 3
+strip = true
+lto = true
