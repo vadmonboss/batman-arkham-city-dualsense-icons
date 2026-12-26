@@ -50,5 +50,9 @@ Windows, Rust (MSVC):
 
 [Иконки DualSense для Batman: Arkham Asylum](https://github.com/vadmonboss/batman-arkham-asylum-dualsense-icons)
 
+## Лицензия
+
+[GPL-3.0](LICENSE). Элементы, взятые из графики игры, принадлежат её правообладателям.
+
 Неофициальный фанатский мод. Не связан с Sony, Warner Bros. и Rocksteady.
 Сторонний код: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
